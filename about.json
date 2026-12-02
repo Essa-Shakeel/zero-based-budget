@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Compares your monthly take-home pay with every budget line",
+    "Shows left to assign, turning green only at exactly zero",
+    "Editable category list with Canadian starter amounts for rent, groceries, car, hydro and TFSA",
+    "Share of income for each line and a donut chart of the split",
+    "Saves your numbers in your browser and exports to CSV"
+  ],
+  "how": "Left to assign is `income - sum of lines`. Each line's share is `amount / income`. The meter is green only when the difference is zero to the cent, amber when money is left over, and red when the lines exceed income.",
+  "topics": ["budgeting", "zero-based-budget", "personal-finance"]
+}

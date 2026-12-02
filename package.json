@@ -1,0 +1,14 @@
+{
+  "name": "zero-based-budget",
+  "version": "1.0.0",
+  "description": "Give every dollar a job. Live 'left to assign' meter that hits exactly zero.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/zero-based-budget/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

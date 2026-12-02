@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" style="--accent:#15803d">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero-Based Budget · Free Open-Source Calculator</title>
+<meta name="description" content="Give every dollar a job. Live 'left to assign' meter that hits exactly zero.">
+<meta property="og:title" content="Zero-Based Budget">
+<meta property="og:description" content="Give every dollar a job. Live 'left to assign' meter that hits exactly zero.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://essa-shakeel.github.io/zero-based-budget/">
+<meta property="og:image" content="https://essa-shakeel.github.io/zero-based-budget/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://essa-shakeel.github.io/zero-based-budget/assets/og.png">
+<meta name="theme-color" content="#15803d">
+<meta name="author" content="Essa Shakeel">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315803d'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3E$%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://essa-shakeel.github.io/finance-100/">Finance 100</a>
+  <span class="tag">#1 · Budgeting & Cash Flow</span>
+  <a class="gh" href="https://github.com/Essa-Shakeel/zero-based-budget">View source on GitHub</a>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Zero-Based Budget</h1>
+    <p class="lead">Give every dollar a job. Live 'left to assign' meter that hits exactly zero.</p>
+  </section>
+
+  <div class="grid wide">
+    <form id="inputs" class="card" autocomplete="off" onsubmit="return false">
+      <h2>Your numbers</h2>
+      <p class="muted">Enter your monthly take-home pay, then give every line a dollar amount. The meter at the top should reach zero. Your numbers are saved in this browser only.</p>
+      <label class="field"><span>Monthly take-home income</span><input type="number" name="income" value="4000" min="0" step="any"><small>After tax and payroll deductions</small></label>
+      <div id="lines"></div>
+      <div class="actions">
+        <button type="button" id="export" class="ghost">Export CSV</button>
+        <button type="button" id="reset" class="ghost">Reset to example</button>
+      </div>
+    </form>
+    <section id="results" class="card" aria-live="polite">
+      <h2>Results</h2>
+      <div id="kpis" class="kpis"></div>
+      <p class="note" id="verdict"></p>
+      <h3>Share of income</h3>
+      <div id="table"></div>
+      <div class="chart short"><canvas id="chart" role="img" aria-label="Donut chart of monthly budget lines as a share of income"></canvas></div>
+    </section>
+  </div>
+
+  <section class="card how">
+    <h2>How it works</h2>
+    <p>Zero-based budgeting means every dollar of income is given a job before the month starts. Left to assign is <code>income - sum of lines</code>. When it reaches exactly zero, nothing is unplanned.</p>
+    <p>Each line shows its share of income: <code>amount / income</code>. A line of 1,500 on 4,000 of income is 37.5%. Lines add up to the total assigned. The donut chart uses the same shares.</p>
+    <p>The meter turns amber when money is left over and red when the lines add up to more than your income. Zero is the only green result.</p>
+    <p>Limits: the tool does not track what you actually spend, and it does not handle irregular income or annual bills. Divide an annual bill by 12 and add it as a line. Figures are editable defaults; check your own pay stub and current rates.</p>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">
+  Built by <a href="https://www.essashakeel.com">Essa Shakeel</a> ·
+  <a href="https://github.com/Essa-Shakeel/zero-based-budget">Source code (MIT)</a> ·
+  Part of <a href="https://essa-shakeel.github.io/finance-100/">Finance 100</a>, 100 free open-source money tools.<br>
+  Educational tool, not financial advice. Runs 100% in your browser: nothing you type is sent anywhere.
+</div></footer>
+</body>
+</html>
